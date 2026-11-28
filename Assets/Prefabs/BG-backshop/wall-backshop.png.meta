@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      wall-backshop_0: 9047768650385827834
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Dailymilk_0: 3900402115270590910
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

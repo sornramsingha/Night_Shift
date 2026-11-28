@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      100bath-outline_0: 5647554151541951520
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
